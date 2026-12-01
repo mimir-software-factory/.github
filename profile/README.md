@@ -1,6 +1,9 @@
 <div align="center">
   <a href="https://mimir-software-factory.github.io/">
-    <img src="https://github.com/mimir-software-factory/.github/raw/main/files/mimir-mark.png" width="380" alt="Mímir Software Factory" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mimir-software-factory/.github/raw/main/files/mimir-lockup-dark.png" />
+      <img src="https://github.com/mimir-software-factory/.github/raw/main/files/mimir-lockup-light.png" width="340" alt="Mímir Software Factory" />
+    </picture>
   </a>
 
   <h3>AI that makes it to production.</h3>
